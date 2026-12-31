@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kikoemon.github.io/kiko-player-site/sitemap.xml
